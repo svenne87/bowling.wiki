@@ -1,4 +1,4 @@
-# Design and thoughts
+## Structure
 
 ### Match
 * id
@@ -25,7 +25,7 @@
 
 ## Player
 * id
-* name (Two players in the same Match can't have the same name)
+* name (For display, two players in the same Match can't have the same name)
 * unique_identifier (Used to allow for remote play)
 * created_at 
 * updated_at
@@ -43,7 +43,10 @@
 * type (0 = regular, 1 = spare, 2 = strike, 3 = violation (not used) 4 = no_action (for roll after strike)
 * award_count (If roll is a Strike, keep track of awards that are awarded)
 * created_at 
-* updated_at  (created_at and updated_at are used to check if GameRound has been played) 
+* updated_at (created_at and updated_at are used to check if GameRound has been played) 
+
+
+## Thoughts
 
 A Match consists of several Players (two in this case).
 Each Match has several Games (10 in this case, each one representing a Frame).
