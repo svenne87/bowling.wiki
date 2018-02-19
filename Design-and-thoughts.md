@@ -13,7 +13,7 @@
 * created_at
 * updated_at
 
-## Game
+### Game
 * id
 * name (Just used for display, 1 - 10)
 * number (Game number 1 - 10, sorting by number)
@@ -23,17 +23,17 @@
 * created_at 
 * updated_at
 
-## Player
+### Player
 * id
 * name (For display, two players in the same Match can't have the same name)
 * unique_identifier (Used to allow for remote play)
 * created_at 
 * updated_at
 
-## MatchPlayer
+### MatchPlayer
 * Each Match contains several Players, and Players can belong to multiple Matches (not they do right now)
 
-## GameRound
+### GameRound
 * id
 * game_id  (each GameRound belongs to a Game)
 * player_Id (each GameRound belongs to a Player)
